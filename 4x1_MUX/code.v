@@ -11,4 +11,5 @@ module MUX_4x1(
       2'b11 : y = I[3];
     endcase
   end
+endmodule
   
